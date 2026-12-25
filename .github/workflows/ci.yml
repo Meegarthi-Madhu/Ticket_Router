@@ -90,7 +90,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release download model-v1.0.0 \
+          gh release download model-v1.0.0-4492a0654467 \
             --repo "$GITHUB_REPOSITORY" \
             --pattern "ticketrouter-model-v1.zip" \
             --dir release
@@ -120,6 +120,6 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository }}:latest
-            ghcr.io/${{ github.repository }}:${{ github.sha }}
+            ghcr.io/meegarthi-madhu/ticket_router:latest
+            ghcr.io/meegarthi-madhu/ticket_router:${{ github.sha }}
 
